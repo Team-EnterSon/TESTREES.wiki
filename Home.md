@@ -11,7 +11,7 @@
 - [저장소 운용](https://github.com/Team-EnterSon/TESTREES/wiki/%EC%A0%80%EC%9E%A5%EC%86%8C-%EC%9A%B4%EC%9A%A9)
 
 ## 기획
-- 추가 예정
+- [기획 메모](https://github.com/Team-EnterSon/TESTREES/wiki/%EA%B8%B0%ED%9A%8D-%EA%B0%84%EB%8B%A8-%EB%A9%94%EB%AA%A8)
 
 ## 구현
 - [C# Coding Convention](https://github.com/Team-EnterSon/TESTREES/wiki/C%23-Coding-Convention)
