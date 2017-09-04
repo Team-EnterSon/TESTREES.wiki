@@ -7,7 +7,7 @@
 테스트리스 아니고 테스투리스라고 합시다.
 
 ## 팀 운용
-- 이슈 트래커 운용 방법
+- [이슈 트래커 운용 방법](https://github.com/Team-EnterSon/TESTREES/wiki/%EC%9D%B4%EC%8A%88-%ED%8A%B8%EB%9E%98%EC%BB%A4-%EC%9A%B4%EC%9A%A9)
 - 저장소 운용 방법
 
 ## 기획
