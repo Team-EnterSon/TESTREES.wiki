@@ -16,6 +16,3 @@
 ## 구현
 - [C# Coding Convention](https://github.com/Team-EnterSon/TESTREES/wiki/C%23-Coding-Convention)
 - [Multiplayer Architecture](https://github.com/Team-EnterSon/TESTREES/wiki/%EB%A9%80%ED%8B%B0%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4-%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90)
-- 서버<->클라 네트워크 모델 // wsong님이 작성해 주실 거에용
-- 서버 아키텍쳐 // wsong님이 작성해 주실 거에용
-  - 게임서버 설계 // wsong님이 작성해 주실 거에용
